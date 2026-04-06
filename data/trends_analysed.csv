@@ -1,0 +1,99 @@
+,post_id,title,category,score,num_comments,author,collected_at,engagement,is_popular
+0,47637757,Apple: Embarrassingly Simple Self-Distillation Improves Code Generation,technology,78,18,Anon84,2026-04-04 12:14:03,0.22784810126582278,False
+1,47633396,Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw,technology,784,612,firloop,2026-04-04 12:14:03,0.7796178343949045,True
+2,47633131,"Run Linux containers on Android, no root required",technology,142,52,politelemon,2026-04-04 12:14:03,0.36363636363636365,True
+3,47618223,We replaced RAG with a virtual filesystem for our AI documentation assistant,technology,330,123,denssumesh,2026-04-04 12:14:03,0.3716012084592145,True
+4,47633855,Claude Code Found a Linux Vulnerability Hidden for 23 Years,technology,70,47,eichin,2026-04-04 12:14:03,0.6619718309859155,False
+5,47622616,The Technocracy Movement of the 1930s,technology,117,93,lazydogbrownfox,2026-04-04 12:14:03,0.788135593220339,False
+6,47621792,Post Mortem: axios NPM supply chain compromise,technology,269,121,Kyro38,2026-04-04 12:14:03,0.44814814814814813,True
+7,47632503,"Iran strikes leave Amazon availability zones ""hard down"" in Bahrain and Dubai",technology,200,102,upofadown,2026-04-04 12:14:03,0.5074626865671642,True
+8,47633640,How to Write Unmaintainable Code (1999),technology,42,11,downbad_,2026-04-04 12:14:03,0.2558139534883721,False
+9,47609492,50 years measuring the cleanest air,technology,14,1,defrost,2026-04-04 12:14:03,0.06666666666666667,False
+10,47579818,What we learned building 100 API integrations with OpenCode,technology,96,21,rguldener,2026-04-04 12:14:03,0.21649484536082475,False
+11,47587339,DCJ11Hack+ – DEC PDP/11 based homebrew computer,technology,26,0,zdw,2026-04-04 12:14:03,0.0,False
+12,47617376,OpenAI Acquires TBPN,technology,236,190,surprisetalk,2026-04-04 12:14:03,0.8016877637130801,True
+13,47594936,GitHub has DMCA'd nearly all forks of the official Claude-code repo,technology,45,48,cg505,2026-04-04 12:14:03,1.0434782608695652,False
+14,47612724,Lemonade by AMD: a fast and open source local LLM server using GPU and NPU,technology,557,112,AbuAssar,2026-04-04 12:14:03,0.2007168458781362,True
+15,47615490,Artemis computer running two instances of MS outlook; they can't figure out why,technology,485,355,mooreds,2026-04-04 12:14:03,0.7304526748971193,True
+16,47625244,Critics say EU risks ceding control of its tech laws under U.S. pressure,technology,228,136,nickslaughter02,2026-04-04 12:14:03,0.5938864628820961,True
+17,47618189,Tailscale's new macOS home,technology,556,302,tosh,2026-04-04 12:14:03,0.5421903052064632,True
+18,47635340,Let's be Honest about AI Coding,technology,8,2,lordofmoria,2026-04-04 12:14:03,0.2222222222222222,False
+19,47617415,Good ideas do not need lots of lies in order to gain public acceptance (2008),technology,356,190,sedev,2026-04-04 12:14:03,0.5322128851540616,True
+20,47634240,OpenAI Cap Table leak reveals Microsoft's 18x return,technology,28,3,diehunde,2026-04-04 12:14:03,0.10344827586206896,False
+21,47633514,"Writing an LLM from scratch, part 32h – Interventions: full fat float32",technology,6,0,gpjt,2026-04-04 12:14:03,0.0,False
+22,47627419,The Axios supply chain attack used individually targeted social engineering,worldnews,40,10,cmitsakis,2026-04-04 12:14:03,0.24390243902439024,False
+23,47625311,Bun: cgroup-aware AvailableParallelism / HardwareConcurrency on Linux,worldnews,43,21,tosh,2026-04-04 12:14:03,0.4772727272727273,False
+24,47615002,Qwen3.6-Plus: Towards real world agents,worldnews,579,202,pretext,2026-04-04 12:14:03,0.3482758620689655,True
+25,47596739,Mercor says it was hit by cyberattack tied to compromise LiteLLM,worldnews,150,45,jackson-mcd,2026-04-04 12:14:03,0.2980132450331126,True
+26,47633734,ENiGMA½ BBS Software,worldnews,7,1,NuSkooler,2026-04-04 12:14:03,0.125,False
+27,47615756,Renewables reached nearly 50% of global electricity capacity last year,worldnews,293,145,Growtika,2026-04-04 12:14:03,0.4931972789115646,True
+28,47624317,New Rowhammer attacks give complete control of machines running Nvidia GPUs,worldnews,128,10,01-_-,2026-04-04 12:14:03,0.07751937984496124,False
+29,47618221,The Australian government has announced gambling advertising reforms,worldnews,132,100,gostsamo,2026-04-04 12:14:03,0.7518796992481203,False
+30,47625860,Ubuntu now has higher system hardware requirements than Windows 11,worldnews,22,7,bundie,2026-04-04 12:14:03,0.30434782608695654,False
+31,47634086,Vermin Supreme: When I'm President Everyone Gets a Free Pony [video],worldnews,8,4,nomilk,2026-04-04 12:14:03,0.4444444444444444,False
+32,47634567,NHS staff resist using Palantir software,worldnews,12,0,abdelhousni,2026-04-04 12:14:03,0.0,False
+33,47629840,North Korea–linked hackers drain $285M from Drift in sophisticated attack,worldnews,6,2,lschueller,2026-04-04 12:14:03,0.2857142857142857,False
+34,47620426,Amazon data center in Bahrain attacked by Iranian Revolutionary Guards,worldnews,25,5,topherPedersen,2026-04-04 12:14:03,0.19230769230769232,False
+35,47585008,"7,655 Ransomware Claims in One Year: Group, Sector, and Country Breakdown",worldnews,61,14,adulion,2026-04-04 12:14:03,0.22580645161290322,False
+36,47601310,"Iran war sparks renewables boom as Europeans rush to buy solar, heat pumps, EVs",worldnews,85,120,vrganj,2026-04-04 12:14:03,1.3953488372093024,False
+37,47613668,Show HN: Abject: the first self-aware object runtime,worldnews,9,3,mempko,2026-04-04 12:14:03,0.3,False
+38,47634852,Meta lays off hundreds as tech giant pushes forward with AI investment,worldnews,10,1,1vuio0pswjnm7,2026-04-04 12:14:03,0.09090909090909091,False
+39,47617630,"Show HN: Mac-hardware toys, control your Mac's hardware like a modular synth",worldnews,7,1,nikisweeting,2026-04-04 12:14:03,0.125,False
+40,47615058,Old code never dies: why legacy software is often safer than new code,worldnews,5,0,speckx,2026-04-04 12:14:03,0.0,False
+41,47632990,"'Call A Boomer' phonebooth fosters cross-country, multi-generational connections",worldnews,5,0,gnabgib,2026-04-04 12:14:03,0.0,False
+42,47592113,"Jami – free/libre, end-to-end encrypted, and private communication software",worldnews,43,3,smartmic,2026-04-04 12:14:03,0.06818181818181818,False
+43,47608080,Show HN: 65k AI voters predict UK local elections with 75% accuracy,worldnews,8,9,JasonDuke,2026-04-04 12:14:03,1.0,False
+44,47606909,Cindy Cohn of the EFF Interviewed by Jon Stewart on the Daily Show [video],worldnews,35,1,latexr,2026-04-04 12:14:03,0.027777777777777776,False
+45,47612035,UK Government unveils rules to end subscription traps,worldnews,26,6,_____k,2026-04-04 12:14:03,0.2222222222222222,False
+46,47620400,Iran attacks Oracle data center in Dubai,worldnews,13,5,topherPedersen,2026-04-04 12:14:03,0.35714285714285715,False
+47,47590194,The one-line config that blocks most smash-and-grab supply chain attacks,worldnews,5,0,DaniAkash,2026-04-04 12:14:03,0.0,False
+48,47633676,"Extra usage credit for Claude to celebrate usage bundles launch (Pro, Max, Team)",sports,58,50,angst,2026-04-04 12:14:03,0.847457627118644,False
+49,47609564,Steam on Linux Use Skyrocketed Above 5% in March,sports,772,362,hkmaxpro,2026-04-04 12:14:03,0.4683053040103493,True
+50,47621557,Show HN: SkiFlee (an HTML5 game),sports,7,8,BSTRhino,2026-04-04 12:14:03,1.0,False
+51,47607775,"""Special 301"" Comments on Nintendo Game Piracy in Asia and Latin America (1994)",sports,7,0,Lammy,2026-04-04 12:14:03,0.0,False
+52,47632504,"""Cognitive surrender"" leads AI users to abandon logical thinking, research finds",science,78,34,Bender,2026-04-04 12:14:03,0.43037974683544306,False
+53,47604155,SpaceX files to go public,science,393,569,nutjob2,2026-04-04 12:14:03,1.4441624365482233,True
+54,47607394,SolveSpace (open source 2D/3D CAD) working on Windows 2000 (2025),science,40,6,ruevs,2026-04-04 12:14:03,0.14634146341463414,False
+55,47586614,Open source CAD in the browser (Solvespace),science,369,126,phkahler,2026-04-04 12:14:03,0.34054054054054056,True
+56,47588349,GitHub Monaspace Case Study,science,146,50,homebrewer,2026-04-04 12:14:03,0.3401360544217687,True
+57,47624879,Switzerland hosts 'CERN of semiconductor research',science,33,6,teleforce,2026-04-04 12:14:03,0.17647058823529413,False
+58,47630141,Quantum computer researchers: Bitcoin encryption breakable in a few years,science,15,6,croes,2026-04-04 12:14:03,0.375,False
+59,47636710,Trump proposes steep cut to NASA budget as astronauts head for the Moon,science,5,1,whiteboardr,2026-04-04 12:14:03,0.16666666666666666,False
+60,47609883,"Salomi, a research repo on extreme low-bit transformer quantization",science,12,4,Edward9055,2026-04-04 12:14:03,0.3076923076923077,False
+61,47609725,Show HN: NASA Artemis II Mission Timeline Tracker,science,92,17,AustinDev,2026-04-04 12:14:03,0.1827956989247312,False
+62,47585860,"In Expanding de Sitter Space, Quantum Mechanics Gets More Elusive",science,32,2,pseudolus,2026-04-04 12:14:03,0.06060606060606061,False
+63,47620867,Proton Workspace: An encrypted suite for team collaboration,science,26,4,teekert,2026-04-04 12:14:03,0.14814814814814814,False
+64,47628606,"Hello, World - NASA",science,5,0,lateforwork,2026-04-04 12:14:03,0.0,False
+65,47620442,NASA: Artemis II Real time tracking with multiple views,science,11,0,ColinWright,2026-04-04 12:14:03,0.0,False
+66,47612775,The SpaceX IPO: retail investor notes,science,96,94,u1hcw9nx,2026-04-04 12:14:03,0.9690721649484536,False
+67,47590261,Ask HN: Academic study on AI's impact on software development – want to join?,science,30,15,research2026,2026-04-04 12:14:03,0.4838709677419355,False
+68,47633947,The FAA’s flight restriction for drones is an attempt to criminalize filming ICE,entertainment,423,130,detaro,2026-04-04 12:14:03,0.30660377358490565,True
+69,47625952,Show HN: I built a frontpage for personal blogs,entertainment,721,185,ramkarthikk,2026-04-04 12:14:03,0.2562326869806094,True
+70,47635033,Show HN: Travel Hacking Toolkit – Points search and trip planning with AI,entertainment,74,34,borski,2026-04-04 12:14:03,0.4533333333333333,False
+71,47624645,Show HN: Apfel – The free AI already on your Mac,entertainment,683,141,franze,2026-04-04 12:14:03,0.20614035087719298,True
+72,47626598,Show HN: ctx – an Agentic Development Environment (ADE),entertainment,43,51,luca-ctx,2026-04-04 12:14:03,1.1590909090909092,False
+73,47632750,Show HN: TinyOS – A minimalist RTOS for Cortex-M written in C,entertainment,97,39,hpscript,2026-04-04 12:14:03,0.3979591836734694,False
+74,47631030,Show HN: Ismcpdead.com – Live dashboard tracking MCP adoption and sentiment,entertainment,32,19,sagirodin,2026-04-04 12:14:03,0.5757575757575758,False
+75,47630109,Firm boosts H.264 streaming license fees from $100k up to staggering $4.5M,entertainment,171,67,MaximilianEmel,2026-04-04 12:14:03,0.38953488372093026,True
+76,47632692,Show HN: Mtproto.zig – High-performance Telegram proxy with DPI evasion,entertainment,17,11,slp3r,2026-04-04 12:14:03,0.6111111111111112,False
+77,47631648,Automatic Textbook Formalization,entertainment,40,17,tzury,2026-04-04 12:14:03,0.4146341463414634,False
+78,47621438,Show HN: Made a little Artemis II tracker,entertainment,145,54,codingmoh,2026-04-04 12:14:03,0.3698630136986301,True
+79,47632901,Sandbox Strategy Game for AI,entertainment,6,0,Stefan_Golas,2026-04-04 12:14:03,0.0,False
+80,47606560,"Show HN: Dull – Instagram Without Reels, YouTube Without Shorts (iOS)",entertainment,149,117,kasparnoor,2026-04-04 12:14:03,0.78,True
+81,47635558,Netflix just dropped their first public model on Hugging Face: VOID,entertainment,11,1,rajtilakjee,2026-04-04 12:14:03,0.08333333333333333,False
+82,47612601,"Sweden goes back to basics, swapping screens for books in the classroom",entertainment,895,426,novaRom,2026-04-04 12:14:03,0.47544642857142855,True
+83,47612277,Almighty Lisp: Lisp and Emacs Essentials Book,entertainment,72,4,nemoniac,2026-04-04 12:14:03,0.0547945205479452,False
+84,47615844,Show HN: A P2P messenger with dual network modes (Fast and Tor),entertainment,38,22,Realman78,2026-04-04 12:14:03,0.5641025641025641,False
+85,47612321,Show HN: I built a DNS resolver from scratch in Rust – no DNS libraries,entertainment,109,64,rdme,2026-04-04 12:14:03,0.5818181818181818,False
+86,47617217,Show HN: I tested 15 free AI models at building real software on a $25/year VPS,entertainment,33,4,j0rg3,2026-04-04 12:14:03,0.11764705882352941,False
+87,47623053,"Show HN: Minimal Brain Teaser Web Game (Handcrafted, No AI)",entertainment,22,14,arttaboi,2026-04-04 12:14:03,0.6086956521739131,False
+88,47618247,Show HN: SyNumpy – a Header only C++17 library for working with NumPy Arrays,entertainment,19,3,symisc_devel,2026-04-04 12:14:03,0.15,False
+89,47589856,Show HN: Postgres extension for BM25 relevance-ranked full-text search,entertainment,201,57,tjgreen,2026-04-04 12:14:03,0.28217821782178215,True
+90,47593422,"Show HN: 1-Bit Bonsai, the First Commercially Viable 1-Bit LLMs",entertainment,423,152,PrismML,2026-04-04 12:14:03,0.3584905660377358,True
+91,47603966,Show HN: Flight-Viz – 10K flights on a 3D globe in 3.5MB of Rust+WASM,entertainment,86,45,coolwulf,2026-04-04 12:14:03,0.5172413793103449,False
+92,47594804,Show HN: Claude Code rewritten as a bash script,entertainment,57,19,rpst,2026-04-04 12:14:03,0.3275862068965517,False
+93,47621937,Show HN: A Minimal Basic Inspired by Brainfuck,entertainment,8,0,ADavison2560,2026-04-04 12:14:03,0.0,False
+94,47580910,Show HN: I turned a sketch into a 3D-print pegboard for my kid with an AI agent,entertainment,65,17,virpo,2026-04-04 12:14:03,0.25757575757575757,False
+95,47602986,Show HN: Real-time dashboard for Claude Code agent teams,entertainment,75,29,simple10,2026-04-04 12:14:03,0.3815789473684211,False
+96,47588324,Show HN: Sundial – a new way to look at a weather forecast,entertainment,63,26,izaidi,2026-04-04 12:14:03,0.40625,False
+97,47634503,UN chief tells Trump 'war is not a game show' after US bombs civilian targets,entertainment,20,1,hkhn,2026-04-04 12:14:03,0.047619047619047616,False
